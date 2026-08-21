@@ -1,0 +1,66 @@
+{
+  "bench": "SWE-bench (X-HRR-Corpus repair)",
+  "model": "openzoo/auto",
+  "plausible": 7,
+  "n": 8,
+  "billed": 0.06824625000000001,
+  "direct_total": 0.06824625000000001,
+  "details": [
+    {
+      "instance": "django__django-10973",
+      "ok": true,
+      "cost": 0.006598125,
+      "direct": 0.006598125,
+      "n_prior": 4
+    },
+    {
+      "instance": "django__django-11728",
+      "ok": true,
+      "cost": 0.007974374999999999,
+      "direct": 0.007974374999999999,
+      "n_prior": 4
+    },
+    {
+      "instance": "django__django-13810",
+      "ok": true,
+      "cost": 0.0079065,
+      "direct": 0.0079065,
+      "n_prior": 4
+    },
+    {
+      "instance": "django__django-15629",
+      "ok": false,
+      "cost": 0.009166500000000001,
+      "direct": 0.009166500000000001,
+      "n_prior": 4
+    },
+    {
+      "instance": "scikit-learn__scikit-learn-14894",
+      "ok": true,
+      "cost": 0.008295,
+      "direct": 0.008295,
+      "n_prior": 4
+    },
+    {
+      "instance": "sphinx-doc__sphinx-9591",
+      "ok": true,
+      "cost": 0.00888225,
+      "direct": 0.00888225,
+      "n_prior": 4
+    },
+    {
+      "instance": "sympy__sympy-13091",
+      "ok": true,
+      "cost": 0.009910500000000001,
+      "direct": 0.009910500000000001,
+      "n_prior": 4
+    },
+    {
+      "instance": "sympy__sympy-17139",
+      "ok": true,
+      "cost": 0.009513,
+      "direct": 0.009513,
+      "n_prior": 4
+    }
+  ]
+}

@@ -28,6 +28,10 @@ jobs:
           - swebench_predictions_x-ai_grok-4.6.jsonl
           - swebench_predictions_bound_auto.jsonl
           - swebench_predictions_auto.jsonl
+          # arm 6: X-HRR-Corpus repair — full files + all prior attempts +
+          # strict-harness verdicts bound out-of-band, recalled per call
+          - swebench_predictions_corpus_openzoo_auto.jsonl
+          - swebench_predictions_corpus_x-ai_grok-4.6.jsonl
     steps:
       - uses: actions/checkout@v4
       - run: |
