@@ -101,7 +101,10 @@ async def swe_bound(model):
         x = r.get('x402', {}); direct += x.get('directUsd') or c
         text = r['choices'][0]['message']['content'] or ''
         m = re.search(r'```(?:diff|patch)?\s*\n([\s\S]*?)```', text)
-        patch = (m.group(1) if m else text).strip()
+        # strip() would eat the trailing newline `git apply` REQUIRES —
+        # "patch unexpectedly ends in middle of line" on every patch (measured
+        # in CI run 32525359130: all 32 patch.diff files ended mid-line).
+        patch = (m.group(1) if m else text).strip() + '\n'
         ok = patch.startswith(('diff --git', '--- ')) and any(p in patch for p in files)
         plaus += ok
         preds.append({'instance_id': inst['instance_id'], 'model_name_or_path': model + '+bound',

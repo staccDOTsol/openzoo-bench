@@ -429,7 +429,10 @@ class OfficialBenchmarkRunner:
             c = r['usage'].get('cost', 0.0); cost += c
             text = r['choices'][0]['message']['content'] or ''
             m = re.search(r'```(?:diff|patch)?\s*\n([\s\S]*?)```', text)
-            patch = (m.group(1) if m else text).strip()
+            # git apply REQUIRES a trailing newline; strip() alone fails every
+            # patch with "patch unexpectedly ends in middle of line" (CI run
+            # 32525359130).
+            patch = (m.group(1) if m else text).strip() + '\n'
             plausible = patch.startswith(('diff --git', '--- ')) and any(p in patch for p in files)
             correct += bool(plausible)
             preds.append({'instance_id': inst['instance_id'],
