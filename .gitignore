@@ -1,0 +1,6 @@
+.env
+benchmarks/
+data/
+__pycache__/
+*.pyc
+nohup.out

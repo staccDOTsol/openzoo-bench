@@ -1,0 +1,8 @@
+{
+  "_note": "Nearest PUBLISHED anchors. xAI published NO classic academics (GPQA/AIME/MMLU-Pro/LCB) for grok-4.6 — pattern since grok-4.5. Grok 4 (Jul 2025) is the last official generation with academics; grok-4.5 GPQA low-90s circulates but is not vendor-confirmed.",
+  "GPQA Diamond":  {"ref_model": "Grok 4 (Jul 2025, official)", "score": 88.0, "source": "x.ai Grok 4 launch"},
+  "MMLU-Pro":      {"ref_model": "Grok 4 (Jul 2025, official)", "score": 87.0, "source": "x.ai Grok 4 launch"},
+  "LiveCodeBench": {"ref_model": "Grok 4 (Jul 2025, official)", "score": 79.4, "source": "x.ai Grok 4 launch"},
+  "AIME":          {"ref_model": "Grok 4 (AIME'25, official)",  "score": 91.7, "source": "x.ai Grok 4 launch (AIME 2025, no-tools commonly cited)"},
+  "SWE-bench":     {"ref_model": "none for 4.6; DeepSWE v1.1 65.9% is the nearest xAI-published SWE-style figure", "score": null, "source": "x.ai grok-4-6 page"}
+}

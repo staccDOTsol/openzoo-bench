@@ -1,0 +1,2290 @@
+[
+  {
+    "benchmark_name": "GPQA Diamond",
+    "model_id": "x-ai/grok-4.6",
+    "score": 90.0,
+    "total_cost": 0.18652875000000002,
+    "num_tasks": 50,
+    "cost_per_task": 0.0037305750000000003,
+    "start_time": "2026-08-21T13:36:16.210410",
+    "end_time": "2026-08-21T13:40:38.055291",
+    "duration_seconds": 261.844881,
+    "detailed_results": [
+      {
+        "question_id": 0,
+        "correct": true,
+        "cost": 0.0038220000000000003,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 1,
+        "correct": true,
+        "cost": 0.003825375,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 2,
+        "correct": true,
+        "cost": 0.003834375,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 3,
+        "correct": true,
+        "cost": 0.0038516250000000004,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 4,
+        "correct": true,
+        "cost": 0.002121,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 5,
+        "correct": true,
+        "cost": 0.003043125,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 6,
+        "correct": true,
+        "cost": 0.0030615,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 7,
+        "correct": true,
+        "cost": 0.00328725,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 8,
+        "correct": true,
+        "cost": 0.003115125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 9,
+        "correct": true,
+        "cost": 0.003113625,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 10,
+        "correct": true,
+        "cost": 0.003289125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 11,
+        "correct": true,
+        "cost": 0.00351,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 12,
+        "correct": true,
+        "cost": 0.00360075,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 13,
+        "correct": true,
+        "cost": 0.00384225,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 14,
+        "correct": true,
+        "cost": 0.00394725,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 15,
+        "correct": false,
+        "cost": 0.0038291250000000005,
+        "model_answer": "C",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 16,
+        "correct": true,
+        "cost": 0.00380925,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 17,
+        "correct": false,
+        "cost": 0.0038523750000000003,
+        "model_answer": "B",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 18,
+        "correct": true,
+        "cost": 0.003981,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 19,
+        "correct": true,
+        "cost": 0.0038681250000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 20,
+        "correct": true,
+        "cost": 0.0038962500000000004,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 21,
+        "correct": true,
+        "cost": 0.0038332500000000003,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 22,
+        "correct": true,
+        "cost": 0.003867,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 23,
+        "correct": true,
+        "cost": 0.0038861250000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 24,
+        "correct": true,
+        "cost": 0.003906,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 25,
+        "correct": true,
+        "cost": 0.0039022500000000003,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 26,
+        "correct": true,
+        "cost": 0.0038415000000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 27,
+        "correct": false,
+        "cost": 0.0038763750000000005,
+        "model_answer": "B",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 28,
+        "correct": true,
+        "cost": 0.0039397500000000005,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 29,
+        "correct": true,
+        "cost": 0.003803625,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 30,
+        "correct": true,
+        "cost": 0.0038167500000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 31,
+        "correct": true,
+        "cost": 0.0038152500000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 32,
+        "correct": false,
+        "cost": 0.0038471250000000003,
+        "model_answer": "D",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 33,
+        "correct": true,
+        "cost": 0.003931125000000001,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 34,
+        "correct": true,
+        "cost": 0.0039206250000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 35,
+        "correct": true,
+        "cost": 0.0038403750000000005,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 36,
+        "correct": true,
+        "cost": 0.003820125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 37,
+        "correct": true,
+        "cost": 0.0038883750000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 38,
+        "correct": true,
+        "cost": 0.003873,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 39,
+        "correct": true,
+        "cost": 0.0038640000000000002,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 40,
+        "correct": true,
+        "cost": 0.0038306250000000003,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 41,
+        "correct": true,
+        "cost": 0.003872625,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 42,
+        "correct": false,
+        "cost": 0.0038658750000000004,
+        "model_answer": "A",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 43,
+        "correct": true,
+        "cost": 0.003941625000000001,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 44,
+        "correct": true,
+        "cost": 0.0038242500000000004,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 45,
+        "correct": true,
+        "cost": 0.003795375,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 46,
+        "correct": true,
+        "cost": 0.003826125,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 47,
+        "correct": true,
+        "cost": 0.0038268750000000004,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 48,
+        "correct": true,
+        "cost": 0.003910125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 49,
+        "correct": true,
+        "cost": 0.003862125,
+        "model_answer": "C",
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "MMLU-Pro",
+    "model_id": "x-ai/grok-4.6",
+    "score": 86.0,
+    "total_cost": 0.18900787500000008,
+    "num_tasks": 50,
+    "cost_per_task": 0.0037801575000000016,
+    "start_time": "2026-08-21T13:36:16.217919",
+    "end_time": "2026-08-21T13:39:45.081882",
+    "duration_seconds": 208.863963,
+    "detailed_results": [
+      {
+        "question_id": 8603,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038115000000000002,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 1663,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.003900375,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 7113,
+        "subject": "economics",
+        "correct": true,
+        "cost": 0.0038403750000000005,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 6220,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.0038223750000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 10472,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.0039761250000000005,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 8906,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.00200925,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 7785,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.00304725,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 4749,
+        "subject": "history",
+        "correct": true,
+        "cost": 0.00359475,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 6637,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.00318225,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 1885,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.003536625,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 11062,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.00332025,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 10868,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.003377625,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 3277,
+        "subject": "biology",
+        "correct": true,
+        "cost": 0.003681,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 9386,
+        "subject": "physics",
+        "correct": true,
+        "cost": 0.0038073750000000004,
+        "model_answer": "F",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 10255,
+        "subject": "physics",
+        "correct": true,
+        "cost": 0.0038002500000000002,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 7736,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0037987500000000005,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 9579,
+        "subject": "physics",
+        "correct": true,
+        "cost": 0.003826125,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 10760,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.003806625,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 4141,
+        "subject": "chemistry",
+        "correct": true,
+        "cost": 0.0038167500000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 11040,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.0038696250000000002,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 8161,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.003811875,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 3035,
+        "subject": "biology",
+        "correct": false,
+        "cost": 0.0039585,
+        "model_answer": "C",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 1968,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.004022625,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 1204,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.003983250000000001,
+        "model_answer": "H",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 4676,
+        "subject": "history",
+        "correct": true,
+        "cost": 0.003850875,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 6371,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.003994125,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 1032,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.003938625,
+        "model_answer": "A",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 11249,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.0038763750000000005,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 1760,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.003913125,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 7766,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0037957500000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 11669,
+        "subject": "engineering",
+        "correct": true,
+        "cost": 0.003814875,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 7680,
+        "subject": "economics",
+        "correct": false,
+        "cost": 0.0038295000000000004,
+        "model_answer": "A",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 10566,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.0038613750000000002,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 1821,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.004762125000000001,
+        "model_answer": "B",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 7943,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038433750000000004,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 8104,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0037938750000000004,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 6515,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.0038535,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 5768,
+        "subject": "other",
+        "correct": true,
+        "cost": 0.003834375,
+        "model_answer": "E",
+        "correct_answer": "E"
+      },
+      {
+        "question_id": 2742,
+        "subject": "psychology",
+        "correct": true,
+        "cost": 0.0039405,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 2705,
+        "subject": "psychology",
+        "correct": true,
+        "cost": 0.0038295000000000004,
+        "model_answer": "F",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 8845,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038752500000000002,
+        "model_answer": "F",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 8283,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038332500000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 7789,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.003828375,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 11553,
+        "subject": "engineering",
+        "correct": true,
+        "cost": 0.0038568750000000005,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 12042,
+        "subject": "engineering",
+        "correct": true,
+        "cost": 0.003847875,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 10379,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.003918375,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 11083,
+        "subject": "philosophy",
+        "correct": false,
+        "cost": 0.003916875,
+        "model_answer": "A",
+        "correct_answer": "E"
+      },
+      {
+        "question_id": 11081,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.00388725,
+        "model_answer": "E",
+        "correct_answer": "E"
+      },
+      {
+        "question_id": 1662,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.0038902500000000005,
+        "model_answer": "C",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 4148,
+        "subject": "chemistry",
+        "correct": true,
+        "cost": 0.003820125,
+        "model_answer": "D",
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "AIME 2024",
+    "model_id": "x-ai/grok-4.6",
+    "score": 90.0,
+    "total_cost": 0.16090350000000003,
+    "num_tasks": 30,
+    "cost_per_task": 0.005363450000000001,
+    "start_time": "2026-08-21T13:36:16.642938",
+    "end_time": "2026-08-21T13:43:52.598093",
+    "duration_seconds": 455.955155,
+    "detailed_results": [
+      {
+        "problem_id": "2024-II-4",
+        "correct": true,
+        "cost": 0.015088125,
+        "model_answer": "33",
+        "expected": "33"
+      },
+      {
+        "problem_id": "2024-II-12",
+        "correct": true,
+        "cost": 0.015104625000000002,
+        "model_answer": "23",
+        "expected": "23"
+      },
+      {
+        "problem_id": "2024-I-4",
+        "correct": true,
+        "cost": 0.0031305,
+        "model_answer": "116",
+        "expected": "116"
+      },
+      {
+        "problem_id": "2024-I-3",
+        "correct": true,
+        "cost": 0.003124125,
+        "model_answer": "809",
+        "expected": "809"
+      },
+      {
+        "problem_id": "2024-I-8",
+        "correct": true,
+        "cost": 0.003128625,
+        "model_answer": "197",
+        "expected": "197"
+      },
+      {
+        "problem_id": "2024-I-12",
+        "correct": false,
+        "cost": 0.0043755,
+        "model_answer": "384",
+        "expected": "385"
+      },
+      {
+        "problem_id": "2024-I-11",
+        "correct": false,
+        "cost": 0.004918875,
+        "model_answer": "",
+        "expected": "371"
+      },
+      {
+        "problem_id": "2024-II-11",
+        "correct": true,
+        "cost": 0.00489075,
+        "model_answer": "601",
+        "expected": "601"
+      },
+      {
+        "problem_id": "2024-I-2",
+        "correct": true,
+        "cost": 0.004993875,
+        "model_answer": "25",
+        "expected": "25"
+      },
+      {
+        "problem_id": "2024-II-6",
+        "correct": true,
+        "cost": 0.0049035,
+        "model_answer": "55",
+        "expected": "55"
+      },
+      {
+        "problem_id": "2024-I-7",
+        "correct": true,
+        "cost": 0.0045971250000000005,
+        "model_answer": "540",
+        "expected": "540"
+      },
+      {
+        "problem_id": "2024-II-3",
+        "correct": true,
+        "cost": 0.004405875,
+        "model_answer": "45",
+        "expected": "45"
+      },
+      {
+        "problem_id": "2024-I-1",
+        "correct": true,
+        "cost": 0.0044208749999999995,
+        "model_answer": "204",
+        "expected": "204"
+      },
+      {
+        "problem_id": "2024-II-7",
+        "correct": true,
+        "cost": 0.004384875,
+        "model_answer": "699",
+        "expected": "699"
+      },
+      {
+        "problem_id": "2024-I-6",
+        "correct": true,
+        "cost": 0.004380375,
+        "model_answer": "294",
+        "expected": "294"
+      },
+      {
+        "problem_id": "2024-I-13",
+        "correct": true,
+        "cost": 0.0043755,
+        "model_answer": "110",
+        "expected": "110"
+      },
+      {
+        "problem_id": "2024-I-15",
+        "correct": true,
+        "cost": 0.0043965,
+        "model_answer": "721",
+        "expected": "721"
+      },
+      {
+        "problem_id": "2024-II-15",
+        "correct": false,
+        "cost": 0.004403625,
+        "model_answer": "6",
+        "expected": "315"
+      },
+      {
+        "problem_id": "2024-II-10",
+        "correct": true,
+        "cost": 0.004891875,
+        "model_answer": "468",
+        "expected": "468"
+      },
+      {
+        "problem_id": "2024-II-9",
+        "correct": true,
+        "cost": 0.005037,
+        "model_answer": "902",
+        "expected": "902"
+      },
+      {
+        "problem_id": "2024-II-14",
+        "correct": true,
+        "cost": 0.005145375,
+        "model_answer": "211",
+        "expected": "211"
+      },
+      {
+        "problem_id": "2024-II-5",
+        "correct": true,
+        "cost": 0.0051600000000000005,
+        "model_answer": "80",
+        "expected": "80"
+      },
+      {
+        "problem_id": "2024-I-9",
+        "correct": true,
+        "cost": 0.00516075,
+        "model_answer": "480",
+        "expected": "480"
+      },
+      {
+        "problem_id": "2024-II-2",
+        "correct": true,
+        "cost": 0.005172,
+        "model_answer": "236",
+        "expected": "236"
+      },
+      {
+        "problem_id": "2024-II-1",
+        "correct": true,
+        "cost": 0.0051851250000000005,
+        "model_answer": "73",
+        "expected": "73"
+      },
+      {
+        "problem_id": "2024-I-10",
+        "correct": true,
+        "cost": 0.005265000000000001,
+        "model_answer": "113",
+        "expected": "113"
+      },
+      {
+        "problem_id": "2024-II-8",
+        "correct": true,
+        "cost": 0.005222625000000001,
+        "model_answer": "127",
+        "expected": "127"
+      },
+      {
+        "problem_id": "2024-I-14",
+        "correct": true,
+        "cost": 0.0052605,
+        "model_answer": "104",
+        "expected": "104"
+      },
+      {
+        "problem_id": "2024-I-5",
+        "correct": true,
+        "cost": 0.005165250000000001,
+        "model_answer": "104",
+        "expected": "104"
+      },
+      {
+        "problem_id": "2024-II-13",
+        "correct": true,
+        "cost": 0.00521475,
+        "model_answer": "321",
+        "expected": "321"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "LiveCodeBench (stdin, test6)",
+    "model_id": "x-ai/grok-4.6",
+    "score": 91.66666666666666,
+    "total_cost": 0.05692124999999999,
+    "num_tasks": 12,
+    "cost_per_task": 0.004743437499999999,
+    "start_time": "2026-08-21T13:36:18.049333",
+    "end_time": "2026-08-21T13:38:46.582464",
+    "duration_seconds": 148.533131,
+    "detailed_results": [
+      {
+        "title": "9x9 Sum",
+        "correct": true,
+        "cost": 0.007695375000000001,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Count Arrays",
+        "correct": true,
+        "cost": 0.007665000000000001,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Happy New Year 2025",
+        "correct": true,
+        "cost": 0.003136875,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Snake Numbers",
+        "correct": true,
+        "cost": 0.003185625,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Coming of Age Celebration",
+        "correct": true,
+        "cost": 0.003684375,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Heavy Snake",
+        "correct": true,
+        "cost": 0.004084875,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Simultaneous Kagamimochi 2",
+        "correct": true,
+        "cost": 0.004282875,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Various Kagamimochi",
+        "correct": true,
+        "cost": 0.004584375,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "?UPC",
+        "correct": true,
+        "cost": 0.0049935,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Dangerous Sugoroku",
+        "correct": false,
+        "cost": 0.004552125,
+        "tests_passed": "0/8"
+      },
+      {
+        "title": "Simultaneous Kagamimochi",
+        "correct": true,
+        "cost": 0.00456975,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Squares in Circle",
+        "correct": true,
+        "cost": 0.0044865,
+        "tests_passed": "8/8"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "SWE-bench Verified (plausible-patch*, 8 oracle)",
+    "model_id": "x-ai/grok-4.6",
+    "score": 25.0,
+    "total_cost": 0.07258395000000001,
+    "num_tasks": 8,
+    "cost_per_task": 0.009072993750000001,
+    "start_time": "2026-08-21T13:36:18.163020",
+    "end_time": "2026-08-21T13:47:16.309676",
+    "duration_seconds": 658.146656,
+    "detailed_results": [
+      {
+        "instance": "sphinx-doc__sphinx-9591",
+        "plausible_patch": true,
+        "cost": 0.021554625,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "sympy__sympy-17139",
+        "plausible_patch": true,
+        "cost": 0.0087282375,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-13810",
+        "plausible_patch": false,
+        "cost": 0.004149075,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "sympy__sympy-13091",
+        "error": "API error: {'error': {'message': 'openzoo proxy error: This operation was aborted'}}"
+      },
+      {
+        "instance": "scikit-learn__scikit-learn-14894",
+        "plausible_patch": false,
+        "cost": 0.0058540499999999995,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-10973",
+        "plausible_patch": false,
+        "cost": 0.0053174625,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-15629",
+        "plausible_patch": false,
+        "cost": 0.0215772,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-11728",
+        "plausible_patch": false,
+        "cost": 0.0054033,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "GPQA Diamond",
+    "model_id": "auto",
+    "score": 92.0,
+    "total_cost": 0.18726750000000003,
+    "num_tasks": 50,
+    "cost_per_task": 0.0037453500000000006,
+    "start_time": "2026-08-21T13:36:18.952912",
+    "end_time": "2026-08-21T13:40:38.591232",
+    "duration_seconds": 259.63832,
+    "detailed_results": [
+      {
+        "question_id": 0,
+        "correct": true,
+        "cost": 0.0038220000000000003,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 1,
+        "correct": true,
+        "cost": 0.003825375,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 2,
+        "correct": true,
+        "cost": 0.003834375,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 3,
+        "correct": true,
+        "cost": 0.0038516250000000004,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 4,
+        "correct": true,
+        "cost": 0.003930375000000001,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 5,
+        "correct": true,
+        "cost": 0.00201375,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 6,
+        "correct": true,
+        "cost": 0.0030615,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 7,
+        "correct": true,
+        "cost": 0.0032235,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 8,
+        "correct": true,
+        "cost": 0.003115125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 9,
+        "correct": true,
+        "cost": 0.0031305,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 10,
+        "correct": true,
+        "cost": 0.003491625,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 11,
+        "correct": true,
+        "cost": 0.00351,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 12,
+        "correct": true,
+        "cost": 0.0034038749999999998,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 13,
+        "correct": true,
+        "cost": 0.00384225,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 14,
+        "correct": true,
+        "cost": 0.00394725,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 15,
+        "correct": false,
+        "cost": 0.0038291250000000005,
+        "model_answer": "",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 16,
+        "correct": true,
+        "cost": 0.00380925,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 17,
+        "correct": false,
+        "cost": 0.0038523750000000003,
+        "model_answer": "B",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 18,
+        "correct": true,
+        "cost": 0.003981,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 19,
+        "correct": true,
+        "cost": 0.0038681250000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 20,
+        "correct": true,
+        "cost": 0.0038962500000000004,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 21,
+        "correct": true,
+        "cost": 0.0038332500000000003,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 22,
+        "correct": true,
+        "cost": 0.003867,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 23,
+        "correct": true,
+        "cost": 0.0038861250000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 24,
+        "correct": true,
+        "cost": 0.003906,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 25,
+        "correct": true,
+        "cost": 0.0039022500000000003,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 26,
+        "correct": true,
+        "cost": 0.0038415000000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 27,
+        "correct": false,
+        "cost": 0.0038763750000000005,
+        "model_answer": "C",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 28,
+        "correct": true,
+        "cost": 0.0039397500000000005,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 29,
+        "correct": false,
+        "cost": 0.003803625,
+        "model_answer": "D",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 30,
+        "correct": true,
+        "cost": 0.0038167500000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 31,
+        "correct": true,
+        "cost": 0.0038152500000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 32,
+        "correct": true,
+        "cost": 0.0038471250000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 33,
+        "correct": true,
+        "cost": 0.003931125000000001,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 34,
+        "correct": true,
+        "cost": 0.0039206250000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 35,
+        "correct": true,
+        "cost": 0.0038403750000000005,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 36,
+        "correct": true,
+        "cost": 0.003820125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 37,
+        "correct": true,
+        "cost": 0.0038883750000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 38,
+        "correct": true,
+        "cost": 0.003873,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 39,
+        "correct": true,
+        "cost": 0.0038640000000000002,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 40,
+        "correct": true,
+        "cost": 0.0038306250000000003,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 41,
+        "correct": true,
+        "cost": 0.003872625,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 42,
+        "correct": true,
+        "cost": 0.0038658750000000004,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 43,
+        "correct": true,
+        "cost": 0.003941625000000001,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 44,
+        "correct": true,
+        "cost": 0.0038242500000000004,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 45,
+        "correct": true,
+        "cost": 0.003795375,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 46,
+        "correct": true,
+        "cost": 0.003826125,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 47,
+        "correct": true,
+        "cost": 0.0038268750000000004,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 48,
+        "correct": true,
+        "cost": 0.003910125,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 49,
+        "correct": true,
+        "cost": 0.003862125,
+        "model_answer": "C",
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "MMLU-Pro",
+    "model_id": "auto",
+    "score": 86.0,
+    "total_cost": 0.1863960000000001,
+    "num_tasks": 50,
+    "cost_per_task": 0.0037279200000000018,
+    "start_time": "2026-08-21T13:36:18.967168",
+    "end_time": "2026-08-21T13:39:47.137128",
+    "duration_seconds": 208.16996,
+    "detailed_results": [
+      {
+        "question_id": 8603,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038115000000000002,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 1663,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.003900375,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 7113,
+        "subject": "economics",
+        "correct": true,
+        "cost": 0.0038403750000000005,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 6220,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.0038223750000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 10472,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.003196125,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 8906,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.00200925,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 7785,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.002017875,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 4749,
+        "subject": "history",
+        "correct": true,
+        "cost": 0.003311625,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 6637,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.00318225,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 1885,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.00331725,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 11062,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.00332025,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 10868,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.0035745,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 3277,
+        "subject": "biology",
+        "correct": true,
+        "cost": 0.003484125,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 9386,
+        "subject": "physics",
+        "correct": true,
+        "cost": 0.003507375,
+        "model_answer": "F",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 10255,
+        "subject": "physics",
+        "correct": true,
+        "cost": 0.0038002500000000002,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 7736,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0037987500000000005,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 9579,
+        "subject": "physics",
+        "correct": true,
+        "cost": 0.003826125,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 10760,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.003806625,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 4141,
+        "subject": "chemistry",
+        "correct": true,
+        "cost": 0.0038167500000000003,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 11040,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.0038696250000000002,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 8161,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.003811875,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 3035,
+        "subject": "biology",
+        "correct": false,
+        "cost": 0.0039585,
+        "model_answer": "C",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 1968,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.004022625,
+        "model_answer": "G",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 1204,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.003983250000000001,
+        "model_answer": "H",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 4676,
+        "subject": "history",
+        "correct": true,
+        "cost": 0.003850875,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 6371,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.003994125,
+        "model_answer": "J",
+        "correct_answer": "J"
+      },
+      {
+        "question_id": 1032,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.003938625,
+        "model_answer": "A",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 11249,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.0038763750000000005,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 1760,
+        "subject": "law",
+        "correct": true,
+        "cost": 0.003913125,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 7766,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0037957500000000005,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 11669,
+        "subject": "engineering",
+        "correct": true,
+        "cost": 0.003814875,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 7680,
+        "subject": "economics",
+        "correct": false,
+        "cost": 0.0038295000000000004,
+        "model_answer": "A",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 10566,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.0038613750000000002,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 1821,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.004762125000000001,
+        "model_answer": "A",
+        "correct_answer": "G"
+      },
+      {
+        "question_id": 7943,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038433750000000004,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 8104,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0037938750000000004,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 6515,
+        "subject": "health",
+        "correct": true,
+        "cost": 0.0038535,
+        "model_answer": "B",
+        "correct_answer": "B"
+      },
+      {
+        "question_id": 5768,
+        "subject": "other",
+        "correct": true,
+        "cost": 0.003834375,
+        "model_answer": "E",
+        "correct_answer": "E"
+      },
+      {
+        "question_id": 2742,
+        "subject": "psychology",
+        "correct": true,
+        "cost": 0.0039405,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 2705,
+        "subject": "psychology",
+        "correct": true,
+        "cost": 0.0038295000000000004,
+        "model_answer": "F",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 8845,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038752500000000002,
+        "model_answer": "F",
+        "correct_answer": "F"
+      },
+      {
+        "question_id": 8283,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.0038332500000000003,
+        "model_answer": "D",
+        "correct_answer": "D"
+      },
+      {
+        "question_id": 7789,
+        "subject": "math",
+        "correct": true,
+        "cost": 0.003828375,
+        "model_answer": "I",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 11553,
+        "subject": "engineering",
+        "correct": true,
+        "cost": 0.0038568750000000005,
+        "model_answer": "C",
+        "correct_answer": "C"
+      },
+      {
+        "question_id": 12042,
+        "subject": "engineering",
+        "correct": true,
+        "cost": 0.003847875,
+        "model_answer": "H",
+        "correct_answer": "H"
+      },
+      {
+        "question_id": 10379,
+        "subject": "computer science",
+        "correct": true,
+        "cost": 0.003918375,
+        "model_answer": "A",
+        "correct_answer": "A"
+      },
+      {
+        "question_id": 11083,
+        "subject": "philosophy",
+        "correct": false,
+        "cost": 0.003916875,
+        "model_answer": "A",
+        "correct_answer": "E"
+      },
+      {
+        "question_id": 11081,
+        "subject": "philosophy",
+        "correct": true,
+        "cost": 0.00388725,
+        "model_answer": "E",
+        "correct_answer": "E"
+      },
+      {
+        "question_id": 1662,
+        "subject": "law",
+        "correct": false,
+        "cost": 0.0038902500000000005,
+        "model_answer": "C",
+        "correct_answer": "I"
+      },
+      {
+        "question_id": 4148,
+        "subject": "chemistry",
+        "correct": true,
+        "cost": 0.003820125,
+        "model_answer": "D",
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "AIME 2024",
+    "model_id": "auto",
+    "score": 96.66666666666667,
+    "total_cost": 0.15803287500000002,
+    "num_tasks": 30,
+    "cost_per_task": 0.0052677625,
+    "start_time": "2026-08-21T13:36:18.991223",
+    "end_time": "2026-08-21T13:45:58.639377",
+    "duration_seconds": 579.648154,
+    "detailed_results": [
+      {
+        "problem_id": "2024-II-4",
+        "correct": true,
+        "cost": 0.015088125,
+        "model_answer": "33",
+        "expected": "33"
+      },
+      {
+        "problem_id": "2024-II-12",
+        "correct": true,
+        "cost": 0.015104625000000002,
+        "model_answer": "23",
+        "expected": "23"
+      },
+      {
+        "problem_id": "2024-I-4",
+        "correct": true,
+        "cost": 0.00306675,
+        "model_answer": "116",
+        "expected": "116"
+      },
+      {
+        "problem_id": "2024-I-3",
+        "correct": true,
+        "cost": 0.003060375,
+        "model_answer": "809",
+        "expected": "809"
+      },
+      {
+        "problem_id": "2024-I-8",
+        "correct": true,
+        "cost": 0.003331125,
+        "model_answer": "197",
+        "expected": "197"
+      },
+      {
+        "problem_id": "2024-I-12",
+        "correct": true,
+        "cost": 0.003507375,
+        "model_answer": "385",
+        "expected": "385"
+      },
+      {
+        "problem_id": "2024-I-11",
+        "correct": true,
+        "cost": 0.003951375,
+        "model_answer": "371",
+        "expected": "371"
+      },
+      {
+        "problem_id": "2024-II-11",
+        "correct": true,
+        "cost": 0.00392325,
+        "model_answer": "601",
+        "expected": "601"
+      },
+      {
+        "problem_id": "2024-I-2",
+        "correct": true,
+        "cost": 0.004993875,
+        "model_answer": "25",
+        "expected": "25"
+      },
+      {
+        "problem_id": "2024-II-6",
+        "correct": true,
+        "cost": 0.0049035,
+        "model_answer": "55",
+        "expected": "55"
+      },
+      {
+        "problem_id": "2024-I-7",
+        "correct": true,
+        "cost": 0.0045971250000000005,
+        "model_answer": "540",
+        "expected": "540"
+      },
+      {
+        "problem_id": "2024-II-3",
+        "correct": true,
+        "cost": 0.004405875,
+        "model_answer": "45",
+        "expected": "45"
+      },
+      {
+        "problem_id": "2024-I-1",
+        "correct": true,
+        "cost": 0.0044208749999999995,
+        "model_answer": "204",
+        "expected": "204"
+      },
+      {
+        "problem_id": "2024-II-7",
+        "correct": true,
+        "cost": 0.004383,
+        "model_answer": "699",
+        "expected": "699"
+      },
+      {
+        "problem_id": "2024-I-6",
+        "correct": true,
+        "cost": 0.004380375,
+        "model_answer": "294",
+        "expected": "294"
+      },
+      {
+        "problem_id": "2024-I-13",
+        "correct": true,
+        "cost": 0.0043755,
+        "model_answer": "110",
+        "expected": "110"
+      },
+      {
+        "problem_id": "2024-I-15",
+        "correct": true,
+        "cost": 0.004394625,
+        "model_answer": "721",
+        "expected": "721"
+      },
+      {
+        "problem_id": "2024-II-15",
+        "correct": false,
+        "cost": 0.00437925,
+        "model_answer": "9",
+        "expected": "315"
+      },
+      {
+        "problem_id": "2024-II-10",
+        "correct": true,
+        "cost": 0.004891875,
+        "model_answer": "468",
+        "expected": "468"
+      },
+      {
+        "problem_id": "2024-II-9",
+        "correct": true,
+        "cost": 0.004932,
+        "model_answer": "902",
+        "expected": "902"
+      },
+      {
+        "problem_id": "2024-II-14",
+        "correct": true,
+        "cost": 0.005136,
+        "model_answer": "211",
+        "expected": "211"
+      },
+      {
+        "problem_id": "2024-II-5",
+        "correct": true,
+        "cost": 0.0051243750000000005,
+        "model_answer": "80",
+        "expected": "80"
+      },
+      {
+        "problem_id": "2024-I-9",
+        "correct": true,
+        "cost": 0.005125125,
+        "model_answer": "480",
+        "expected": "480"
+      },
+      {
+        "problem_id": "2024-II-2",
+        "correct": true,
+        "cost": 0.005172,
+        "model_answer": "236",
+        "expected": "236"
+      },
+      {
+        "problem_id": "2024-II-1",
+        "correct": true,
+        "cost": 0.0051851250000000005,
+        "model_answer": "73",
+        "expected": "73"
+      },
+      {
+        "problem_id": "2024-I-10",
+        "correct": true,
+        "cost": 0.0052518750000000005,
+        "model_answer": "113",
+        "expected": "113"
+      },
+      {
+        "problem_id": "2024-II-8",
+        "correct": true,
+        "cost": 0.005222625000000001,
+        "model_answer": "127",
+        "expected": "127"
+      },
+      {
+        "problem_id": "2024-I-14",
+        "correct": true,
+        "cost": 0.005206125000000001,
+        "model_answer": "104",
+        "expected": "104"
+      },
+      {
+        "problem_id": "2024-I-5",
+        "correct": true,
+        "cost": 0.005219625,
+        "model_answer": "104",
+        "expected": "104"
+      },
+      {
+        "problem_id": "2024-II-13",
+        "correct": true,
+        "cost": 0.005299125,
+        "model_answer": "321",
+        "expected": "321"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "LiveCodeBench (stdin, test6)",
+    "model_id": "auto",
+    "score": 91.66666666666666,
+    "total_cost": 0.05626875,
+    "num_tasks": 12,
+    "cost_per_task": 0.0046890625,
+    "start_time": "2026-08-21T13:36:19.500998",
+    "end_time": "2026-08-21T13:38:54.668579",
+    "duration_seconds": 155.167581,
+    "detailed_results": [
+      {
+        "title": "9x9 Sum",
+        "correct": true,
+        "cost": 0.007695375000000001,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Count Arrays",
+        "correct": true,
+        "cost": 0.007665000000000001,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Happy New Year 2025",
+        "correct": true,
+        "cost": 0.003136875,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Snake Numbers",
+        "correct": true,
+        "cost": 0.003185625,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Coming of Age Celebration",
+        "correct": true,
+        "cost": 0.0034875,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Heavy Snake",
+        "correct": true,
+        "cost": 0.004051125,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Simultaneous Kagamimochi 2",
+        "correct": true,
+        "cost": 0.004305375,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Various Kagamimochi",
+        "correct": true,
+        "cost": 0.004584375,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "?UPC",
+        "correct": true,
+        "cost": 0.0049935,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Dangerous Sugoroku",
+        "correct": false,
+        "cost": 0.004552125,
+        "tests_passed": "0/8"
+      },
+      {
+        "title": "Simultaneous Kagamimochi",
+        "correct": true,
+        "cost": 0.004125375,
+        "tests_passed": "8/8"
+      },
+      {
+        "title": "Squares in Circle",
+        "correct": true,
+        "cost": 0.0044865,
+        "tests_passed": "8/8"
+      }
+    ]
+  },
+  {
+    "benchmark_name": "SWE-bench Verified (plausible-patch*, 8 oracle)",
+    "model_id": "auto",
+    "score": 25.0,
+    "total_cost": 0.056855280700000004,
+    "num_tasks": 8,
+    "cost_per_task": 0.0071069100875000004,
+    "start_time": "2026-08-21T13:36:19.623556",
+    "end_time": "2026-08-21T13:43:25.852371",
+    "duration_seconds": 426.228815,
+    "detailed_results": [
+      {
+        "instance": "sphinx-doc__sphinx-9591",
+        "plausible_patch": true,
+        "cost": 0.021554625,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "sympy__sympy-17139",
+        "plausible_patch": true,
+        "cost": 0.0087282375,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-13810",
+        "plausible_patch": false,
+        "cost": 0.004149075,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "sympy__sympy-13091",
+        "plausible_patch": false,
+        "cost": 0.0016907755,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "scikit-learn__scikit-learn-14894",
+        "plausible_patch": false,
+        "cost": 0.004946549999999999,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-10973",
+        "plausible_patch": false,
+        "cost": 0.004975125,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-15629",
+        "plausible_patch": false,
+        "cost": 0.004632355199999999,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      },
+      {
+        "instance": "django__django-11728",
+        "plausible_patch": false,
+        "cost": 0.0061785375,
+        "note": "resolved-rate needs docker harness on predictions.jsonl"
+      }
+    ]
+  }
+]

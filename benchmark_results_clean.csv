@@ -1,0 +1,11 @@
+Benchmark,Model,Score (%),$/task,Total Cost,Tasks
+GPQA Diamond,x-ai/grok-4.6,90.0,$0.003731,$0.186529,50
+MMLU-Pro,x-ai/grok-4.6,86.0,$0.003780,$0.189008,50
+AIME 2024,x-ai/grok-4.6,90.0,$0.005363,$0.160904,30
+"LiveCodeBench (stdin, test6)",x-ai/grok-4.6,91.7,$0.004743,$0.056921,12
+"SWE-bench Verified (plausible-patch*, 8 oracle)",x-ai/grok-4.6,25.0,$0.009073,$0.072584,8
+GPQA Diamond,auto,92.0,$0.003745,$0.187268,50
+MMLU-Pro,auto,86.0,$0.003728,$0.186396,50
+AIME 2024,auto,96.7,$0.005268,$0.158033,30
+"LiveCodeBench (stdin, test6)",auto,91.7,$0.004689,$0.056269,12
+"SWE-bench Verified (plausible-patch*, 8 oracle)",auto,25.0,$0.007107,$0.056855,8

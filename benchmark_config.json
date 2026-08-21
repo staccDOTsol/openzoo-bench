@@ -1,0 +1,10 @@
+{
+  "benchmark_paths": {
+    "gpqa": "benchmarks/gpqa",
+    "mmlu_pro": "benchmarks/mmlu-pro",
+    "livecodebench": "benchmarks/livecodebench",
+    "swebench": "benchmarks/swe-bench",
+    "aime": "benchmarks/aime"
+  },
+  "setup_complete": true
+}

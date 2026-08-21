@@ -1,0 +1,88 @@
+================================================================================
+AI BENCHMARK RECEIPT
+Generated: 2026-08-21 14:29:17
+================================================================================
+
+Benchmark: GPQA Diamond
+Model: x-ai/grok-4.6
+Score: 88.4%
+Tasks: 198
+Total Cost: $0.766361
+Cost per Task: $0.003871
+Duration: 1274.3s
+----------------------------------------
+Benchmark: MMLU-Pro
+Model: x-ai/grok-4.6
+Score: 81.0%
+Tasks: 100
+Total Cost: $0.459442
+Cost per Task: $0.004594
+Duration: 602.8s
+----------------------------------------
+Benchmark: AIME 2024
+Model: x-ai/grok-4.6
+Score: 96.7%
+Tasks: 30
+Total Cost: $0.187422
+Cost per Task: $0.006247
+Duration: 479.4s
+----------------------------------------
+Benchmark: LiveCodeBench (test6, full suites)
+Model: x-ai/grok-4.6
+Score: 70.8%
+Tasks: 24
+Total Cost: $0.154949
+Cost per Task: $0.006456
+Duration: 435.3s
+----------------------------------------
+Benchmark: SWE-bench Verified (plausible-patch*, 8 oracle)
+Model: x-ai/grok-4.6
+Score: 37.5%
+Tasks: 8
+Total Cost: $0.183637
+Cost per Task: $0.022955
+Duration: 290.6s
+----------------------------------------
+Benchmark: GPQA Diamond
+Model: auto
+Score: 88.4%
+Tasks: 198
+Total Cost: $0.766368
+Cost per Task: $0.003871
+Duration: 1271.2s
+----------------------------------------
+Benchmark: MMLU-Pro
+Model: auto
+Score: 84.0%
+Tasks: 100
+Total Cost: $0.456494
+Cost per Task: $0.004565
+Duration: 600.0s
+----------------------------------------
+Benchmark: AIME 2024
+Model: auto
+Score: 93.3%
+Tasks: 30
+Total Cost: $0.186225
+Cost per Task: $0.006208
+Duration: 481.6s
+----------------------------------------
+Benchmark: LiveCodeBench (test6, full suites)
+Model: auto
+Score: 75.0%
+Tasks: 24
+Total Cost: $0.155030
+Cost per Task: $0.006460
+Duration: 427.1s
+----------------------------------------
+Benchmark: SWE-bench Verified (plausible-patch*, 8 oracle)
+Model: auto
+Score: 25.0%
+Tasks: 8
+Total Cost: $0.057467
+Cost per Task: $0.007183
+Duration: 198.8s
+----------------------------------------
+
+TOTAL COST: $3.373396
+================================================================================

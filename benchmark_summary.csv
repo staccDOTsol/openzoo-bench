@@ -1,0 +1,4 @@
+Benchmark,Model,Score (%),# Tasks,$/task,Total $,Time (s)
+GPQA Diamond,x-ai/grok-4.6,100.0,1,$0.016226,$0.016226,5.9
+MMLU-Pro,x-ai/grok-4.6,100.0,1,$0.016196,$0.016196,3.3
+AIME,x-ai/grok-4.6,0.0,5,$0.016241,$0.081204,278.0
