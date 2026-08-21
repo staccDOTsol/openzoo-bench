@@ -1,0 +1,62 @@
+name: SWE-bench Verified (strict docker harness)
+
+# WHY ACTIONS AND NOT A POD: the SWE-bench eval images are amd64-only
+# ("no matching manifest for linux/arm64/v8"), and they need a real Docker
+# daemon. Apple Silicon fails on arch; RunPod CPU pods fail on all three counts
+# — they came back arm64, read-only root, and no privileges to start dockerd.
+# ubuntu-latest is x86_64 with a working Docker and is free for public repos,
+# so the strict metric runs where anyone can read the logs.
+
+on:
+  workflow_dispatch:
+    inputs:
+      predictions:
+        description: predictions file to evaluate
+        default: swebench_predictions_bound_x-ai_grok-4.6.jsonl
+  push:
+    paths: ['swebench_predictions_*.jsonl']
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        predictions:
+          - swebench_predictions_bound_x-ai_grok-4.6.jsonl
+          - swebench_predictions_x-ai_grok-4.6.jsonl
+          - swebench_predictions_bound_auto.jsonl
+          - swebench_predictions_auto.jsonl
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "arch: $(uname -m)"
+          docker info | head -5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install swebench datasets
+      - name: Run harness
+        run: |
+          # SWE-bench/SWE-bench_Verified (new org) carries the `image` column
+          # swebench 5.x needs; princeton-nlp/* is the 2025 snapshot and dies
+          # with KeyError: 'image'.
+          python -m swebench.harness.run_evaluation \
+            --dataset_name SWE-bench/SWE-bench_Verified \
+            --predictions_path "${{ matrix.predictions }}" \
+            --max_workers 4 \
+            --run_id "ci_$(basename '${{ matrix.predictions }}' .jsonl | tr . _)"
+      - name: Show report
+        if: always()
+        run: |
+          for f in *.json; do
+            case "$f" in *ci_*) echo "== $f"; cat "$f";; esac
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-${{ strategy.job-index }}
+          path: |
+            *.json
+            logs/run_evaluation/**
