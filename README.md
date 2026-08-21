@@ -94,6 +94,19 @@ eval images, and neither could two RunPod CPU pod attempts — both arm64). Use
 | x-ai/grok-4.6 | **2/8** | 4 | 0 | 25% |
 | auto + bound memory | **2/8** | 0 | 5 | 62.5% |
 | grok-4.6 + bound memory | **1/8** | 2 | 4 | 50% |
+| auto + corpus repair (arm 6) | **4/8** | 0 | 2 | 87.5% |
+| grok-4.6 + corpus repair (arm 6) | **3/8** | 0 | 4 | 100% |
+
+**Arm 6 — the feedback loop** (`memory_arm3_corpus.py`, run
+[32529416079](https://github.com/staccDOTsol/openzoo-bench/actions/runs/32529416079)):
+bind per instance, out-of-band via the gateway's `X-HRR-Corpus` header (recall
+appends a trailing system message — never edits the message list): the full
+files at base_commit + every prior arm's patch + that patch's strict-harness
+verdict and apply log; prompt carries exact ±40-line excerpts around every
+previously-touched region. auto resolved 4/8 — double the best single-shot
+arm — including django-13810, which no prior arm resolved; total generation
+cost $0.07 (auto) / $0.44 (grok). Memory that includes *what failed and why*
+beats memory that only includes the code.
 
 Two honest findings:
 
