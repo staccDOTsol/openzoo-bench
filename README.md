@@ -76,3 +76,36 @@ with academic scores.
 Raw per-question details (answers, latency, tokens, gateway-reported direct cost) are in
 benchmark_results_*.json / memory_arm2_results.json / arm5_results.json. SWE-bench patch
 predictions are in swebench_predictions_*.jsonl (official format, docker-harness ready).
+
+## SWE-bench docker harness (the strict metric)
+
+`swe_harness_reports/` holds the official `run_evaluation` output for all four
+prediction sets. **Resolved: 0/8 on every arm — but no instance actually ran.**
+On Apple Silicon the prebuilt images are amd64-only:
+
+    no matching manifest for linux/arm64/v8 in the manifest list entries
+
+so every instance errored at container create, before any test executed. The
+plausible-patch numbers in REPORT.md are therefore NOT validated by the strict
+metric — they are what they say on the tin, a patch-shape check. Re-running with
+`DOCKER_DEFAULT_PLATFORM=linux/amd64` (in progress) or on an x86 host is what
+closes it. Use `SWE-bench/SWE-bench_Verified` (the new org, has the `image`
+column); `princeton-nlp/SWE-bench_Verified` lacks it and crashes swebench 5.x
+with `KeyError: 'image'`.
+
+## Agent loops: correctness beat savings, on purpose
+
+Running `codex-security` naked against the gateway surfaced three bugs, all
+fixed in x402-tokens: `/v1/responses` 404'd (Responses clients silently fall
+back to api.openai.com and report `401 invalid_api_key`), and BOTH leCore
+`attach` and the dedup layer edited tool conversations — a stateful tool API
+correlates `function_call_output` to `function_call` by server-side id, so any
+edit 400s with `No tool call found for function call output with call_id …`.
+
+The fix is a guard: when a conversation carries tool calls, forward it intact.
+That makes agent loops work and turns memory OFF for them —
+`codex_security_naked_scan.log` shows 732k input tokens, 0 cached. Honest
+statement of the tradeoff: for stateful-tool agents this gateway is currently a
+correctness win and a savings no-op. Out-of-band binding (bind the repo once,
+reference it by id, never mutate the live message list) is the shape that would
+recover the savings; it is not built.

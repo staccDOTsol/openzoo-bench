@@ -1,0 +1,69 @@
+[00:00] Preparing scan
+[00:00] Authentication: API key from OPENAI_API_KEY.
+[00:00] To use your ChatGPT sign-in, retry with --auth chatgpt.
+[00:00] Preparing scan
+[00:01] Scan phase: preflight (0/891 files).
+[00:01] Running scan: preflight | Files: 0/891
+[00:02] Running scan: preflight | Files: 0/891
+[00:08] Tokens: 10,909 input, 0 cached, 239 output. Estimated cost: $0.061715 USD.
+[00:08] Running scan: preflight | Files: 0/891 | Tokens: 10,909 input, 0 cached, 239 output | Cost: $0.061715
+[00:13] Tokens: 17,961 input, 0 cached, 343 output. Estimated cost: $0.100095 USD.
+[00:13] Running scan: preflight | Files: 0/891 | Tokens: 17,961 input, 0 cached, 343 output | Cost: $0.100095
+[00:19] Tokens: 23,695 input, 0 cached, 587 output. Estimated cost: $0.136085 USD.
+[00:19] Running scan: preflight | Files: 0/891 | Tokens: 23,695 input, 0 cached, 587 output | Cost: $0.136085
+[00:24] Tokens: 29,662 input, 0 cached, 771 output. Estimated cost: $0.17144 USD.
+[00:24] Running scan: preflight | Files: 0/891 | Tokens: 29,662 input, 0 cached, 771 output | Cost: $0.17144
+[00:50] Tokens: 47,403 input, 0 cached, 1,007 output. Estimated cost: $0.267225 USD.
+[00:50] Running scan: preflight | Files: 0/891 | Tokens: 47,403 input, 0 cached, 1,007 output | Cost: $0.267225
+[00:54] Tokens: 65,285 input, 0 cached, 1,105 output. Estimated cost: $0.359575 USD.
+[00:54] Running scan: preflight | Files: 0/891 | Tokens: 65,285 input, 0 cached, 1,105 output | Cost: $0.359575
+[01:03] Preflight: worker delegation supported (up to 6 worker slots).
+[01:03] Running scan: preflight | Files: 0/891 | Tokens: 65,285 input, 0 cached, 1,105 output | Cost: $0.359575
+[01:03] Tokens: 87,782 input, 0 cached, 1,329 output. Estimated cost: $0.47878 USD.
+[01:03] Running scan: preflight | Files: 0/891 | Tokens: 87,782 input, 0 cached, 1,329 output | Cost: $0.47878
+[01:10] Tokens: 111,212 input, 0 cached, 1,706 output. Estimated cost: $0.60724 USD.
+[01:10] Running scan: preflight | Files: 0/891 | Tokens: 111,212 input, 0 cached, 1,706 output | Cost: $0.60724
+[01:17] Tokens: 135,880 input, 0 cached, 1,978 output. Estimated cost: $0.73874 USD.
+[01:17] Running scan: preflight | Files: 0/891 | Tokens: 135,880 input, 0 cached, 1,978 output | Cost: $0.73874
+[01:38] Tokens: 151,206 input, 0 cached, 2,113 output. Estimated cost: $0.81942 USD.
+[01:38] Running scan: preflight | Files: 0/891 | Tokens: 151,206 input, 0 cached, 2,113 output | Cost: $0.81942
+[01:41] Tokens: 181,946 input, 0 cached, 2,225 output. Estimated cost: $0.97648 USD.
+[01:41] Running scan: preflight | Files: 0/891 | Tokens: 181,946 input, 0 cached, 2,225 output | Cost: $0.97648
+[01:52] Tokens: 213,651 input, 0 cached, 2,582 output. Estimated cost: $1.145715 USD.
+[01:52] Running scan: preflight | Files: 0/891 | Tokens: 213,651 input, 0 cached, 2,582 output | Cost: $1.145715
+[02:09] Tokens: 246,939 input, 0 cached, 3,360 output. Estimated cost: $1.335495 USD.
+[02:09] Running scan: preflight | Files: 0/891 | Tokens: 246,939 input, 0 cached, 3,360 output | Cost: $1.335495
+[02:24] Tokens: 269,350 input, 0 cached, 4,055 output. Estimated cost: $1.4684 USD.
+[02:24] Running scan: preflight | Files: 0/891 | Tokens: 269,350 input, 0 cached, 4,055 output | Cost: $1.4684
+[02:48] Tokens: 331,589 input, 0 cached, 4,641 output. Estimated cost: $1.797175 USD.
+[02:48] Running scan: preflight | Files: 0/891 | Tokens: 331,589 input, 0 cached, 4,641 output | Cost: $1.797175
+[03:10] Tokens: 395,468 input, 0 cached, 5,381 output. Estimated cost: $2.13877 USD.
+[03:10] Running scan: preflight | Files: 0/891 | Tokens: 395,468 input, 0 cached, 5,381 output | Cost: $2.13877
+[03:28] Tokens: 449,901 input, 0 cached, 5,808 output. Estimated cost: $2.423745 USD.
+[03:28] Running scan: preflight | Files: 0/891 | Tokens: 449,901 input, 0 cached, 5,808 output | Cost: $2.423745
+[04:12] Tokens: 501,395 input, 0 cached, 7,342 output. Estimated cost: $2.727235 USD.
+[04:12] Running scan: preflight | Files: 0/891 | Tokens: 501,395 input, 0 cached, 7,342 output | Cost: $2.727235
+[04:28] Tokens: 553,463 input, 0 cached, 7,597 output. Estimated cost: $2.995225 USD.
+[04:28] Running scan: preflight | Files: 0/891 | Tokens: 553,463 input, 0 cached, 7,597 output | Cost: $2.995225
+[04:49] Tokens: 600,022 input, 0 cached, 8,064 output. Estimated cost: $3.24203 USD.
+[04:49] Running scan: preflight | Files: 0/891 | Tokens: 600,022 input, 0 cached, 8,064 output | Cost: $3.24203
+[05:04] Tokens: 654,234 input, 0 cached, 8,532 output. Estimated cost: $3.52713 USD.
+[05:04] Running scan: preflight | Files: 0/891 | Tokens: 654,234 input, 0 cached, 8,532 output | Cost: $3.52713
+[05:15] Tokens: 706,302 input, 0 cached, 8,725 output. Estimated cost: $3.79326 USD.
+[05:15] Running scan: preflight | Files: 0/891 | Tokens: 706,302 input, 0 cached, 8,725 output | Cost: $3.79326
+[05:22] Tokens: 732,580 input, 0 cached, 8,905 output. Estimated cost: $3.93005 USD.
+[05:22] Running scan: preflight | Files: 0/891 | Tokens: 732,580 input, 0 cached, 8,905 output | Cost: $3.93005
+[05:35] Tokens: 778,642 input, 0 cached, 9,259 output. Estimated cost: $4.17098 USD.
+[05:35] Running scan: preflight | Files: 0/891 | Tokens: 778,642 input, 0 cached, 9,259 output | Cost: $4.17098
+[06:00] Tokens: 829,472 input, 0 cached, 9,614 output. Estimated cost: $4.43578 USD.
+[06:00] Running scan: preflight | Files: 0/891 | Tokens: 829,472 input, 0 cached, 9,614 output | Cost: $4.43578
+[06:50] Tokens: 854,017 input, 0 cached, 12,697 output. Estimated cost: $4.650995 USD.
+[06:50] Running scan: preflight | Files: 0/891 | Tokens: 854,017 input, 0 cached, 12,697 output | Cost: $4.650995
+[07:04] Tokens: 880,860 input, 0 cached, 12,992 output. Estimated cost: $4.79406 USD.
+[07:04] Running scan: preflight | Files: 0/891 | Tokens: 880,860 input, 0 cached, 12,992 output | Cost: $4.79406
+[07:18] Tokens: 907,990 input, 0 cached, 13,406 output. Estimated cost: $4.94213 USD.
+[07:18] Running scan: preflight | Files: 0/891 | Tokens: 907,990 input, 0 cached, 13,406 output | Cost: $4.94213
+[07:29] Tokens: 935,510 input, 0 cached, 13,725 output. Estimated cost: $5.0893 USD.
+[07:29] Running scan: preflight | Files: 0/891 | Tokens: 935,510 input, 0 cached, 13,725 output | Cost: $5.0893
+Could not save the Codex Security scan: Scan agent did not create required draft artifacts: scan-manifest.json, findings.json, coverage.json. Check that the scan agent can run shell commands and write to the scan directory before retrying.
+Partial output was kept at /private/tmp/csec-out4.
