@@ -79,19 +79,37 @@ predictions are in swebench_predictions_*.jsonl (official format, docker-harness
 
 ## SWE-bench docker harness (the strict metric)
 
-`swe_harness_reports/` holds the official `run_evaluation` output for all four
-prediction sets. **Resolved: 0/8 on every arm — but no instance actually ran.**
-On Apple Silicon the prebuilt images are amd64-only:
+The strict harness now runs on GitHub Actions (`.github/workflows/swebench-eval.yml`,
+`ubuntu-latest` = x86_64 + real Docker; Apple Silicon cannot run the amd64-only
+eval images, and neither could two RunPod CPU pod attempts — both arm64). Use
+`SWE-bench/SWE-bench_Verified` (the new org, has the `image` column);
+`princeton-nlp/SWE-bench_Verified` crashes swebench 5.x with `KeyError: 'image'`.
 
-    no matching manifest for linux/arm64/v8 in the manifest list entries
+**Strict results** (run [32526416508](https://github.com/staccDOTsol/openzoo-bench/actions/runs/32526416508),
+8 oracle instances per arm, official `run_evaluation`):
 
-so every instance errored at container create, before any test executed. The
-plausible-patch numbers in REPORT.md are therefore NOT validated by the strict
-metric — they are what they say on the tin, a patch-shape check. Re-running with
-`DOCKER_DEFAULT_PLATFORM=linux/amd64` (in progress) or on an x86 host is what
-closes it. Use `SWE-bench/SWE-bench_Verified` (the new org, has the `image`
-column); `princeton-nlp/SWE-bench_Verified` lacks it and crashes swebench 5.x
-with `KeyError: 'image'`.
+| arm | resolved | empty patch | apply-failed | plausible (patch-shape) |
+|---|---|---|---|---|
+| openzoo/auto | **2/8** | 4 | 2 | 25% |
+| x-ai/grok-4.6 | **2/8** | 4 | 0 | 25% |
+| auto + bound memory | **2/8** | 0 | 5 | 62.5% |
+| grok-4.6 + bound memory | **1/8** | 2 | 4 | 50% |
+
+Two honest findings:
+
+1. **The plausible-patch metric flattered the bound arms.** Bound memory made
+   the model always *attempt* a patch (0 empty vs 4 empty on vanilla), but the
+   patches were written against recalled slices rather than exact file bytes,
+   so hunks mis-anchor and `git apply` rejects them. Strict resolution:
+   bound ≈ vanilla, not the 2.5x the shape-check suggested.
+2. **Coverage is complementary, not redundant.** Vanilla arms resolved
+   {sphinx-9591, sympy-17139}; bound arms resolved {django-11728,
+   scikit-learn-14894} — zero overlap. Union across arms: 4/8. Memory changes
+   *which* problems get solved, not (yet) how many.
+
+Harness bug worth knowing: `git apply` requires a trailing newline. The
+extractor's `strip()` removed it and every patch in the first CI run failed
+with `patch unexpectedly ends in middle of line` — fixed in both runners.
 
 ## Agent loops: correctness beat savings, on purpose
 
