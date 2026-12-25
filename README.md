@@ -14,8 +14,8 @@ LiveCodeBench solutions are executed against the dataset's own test cases.
 
 ## What this is, four ways
 
-**ELI5.** Robots can answer questions. We gave five of them the same 1,500 exam
-questions and wrote down two things for each answer: was it right, and what did it
+**ELI5.** Robots can answer questions. We asked two of them about 1,550 exam
+questions in all and wrote down two things for each answer: was it right, and what did it
 cost. Then we gave them a giant pile of notes and asked again, to see if having
 notes helped or just got in the way. Sometimes the notes helped a lot. Sometimes
 they made things worse. We wrote down both.
@@ -24,9 +24,12 @@ they made things worse. We wrote down both.
 Diamond all 198, MMLU-Pro official 5-shot CoT, AIME 2024, LiveCodeBench test6 with
 executed tests, SWE-bench Verified), open grading, per-question receipts. Five arms
 vary one thing: whether the model has retrieval memory attached, and how much.
-Result you can act on: attaching *irrelevant* memory costs 2–17 accuracy points and
-41x the money; binding *relevant* material and recalling slices took SWE-bench
-plausible-patch from 25% to 62.5% at ~6x lower cost. Reproduce it against any
+Result you can act on: attaching *irrelevant* memory lowered 6 of 8 exam scores (4
+exams, 2 models) by 2.0 to 16.7 points, left 2 unchanged and raised none, at 36x the
+cost ($42.87 against $1.18; 29x to 41x by exam); binding *relevant* material and
+recalling slices took SWE-bench
+plausible-patch from 25% to 62.5% at 1.85x lower cost (auto) and from 37.5% to 62.5%
+at 5.6x lower cost (grok-4.6). Reproduce it against any
 OpenAI-compatible endpoint.
 
 **ELI-Vitalik.** The measurement claim is the point, not the scores. Vendor evals
@@ -37,9 +40,9 @@ token counts, latency, gateway-reported counterfactual cost), and SWE-bench patc
 in official docker-harness format so a third party can rerun the strictest metric
 themselves. The interference finding is the falsifiable part — we publish the case
 where our own product makes results *worse*, with the number attached. Payment rides
-x402 (HTTP 402, on-chain settlement, no account), which is what makes a 1,500-task
-study cost under $10 and reproducible by anyone with a wallet rather than an
-enterprise contract.
+x402 (HTTP 402, on-chain settlement, no account), which is what makes the study
+reproducible by anyone with a wallet rather than an enterprise contract: 1,261 tasks
+cost $7.48, and the 292 with irrelevant memory attached cost $42.92 more.
 
 **ELI-Moose.** leCore/HRR under real load, measured end to end. Corpus 2.43M tokens,
 recall slice ~48-52k, so ~2% surfaced per call. Two regimes, both now quantified:
@@ -57,9 +60,12 @@ what you retrieve matters more than what you store.
 1. clean — no memory attached (v1 harness; kept for the audit trail)
 2. official-protocol — the citable arm (full sets / official templates)
 3. archive-attached — 2.4M tokens of IRRELEVANT memory on every call: measures the
-   interference tax (−2..−17 pts) and the counterfactual (gateway-reported ~40x)
+   interference tax (6 of 8 exam scores fell by 2.0 to 16.7 pts, 2 did not move;
+   242 of 284 answers right against 255 without it) and the counterfactual
+   (gateway-reported ~40x)
 4. bound-relevant — exemplars/oracle files bound once, recalled per call.
-   Headline: SWE-bench plausible-rate 25% -> 62.5% at ~6x lower $/task, because
+   Headline: SWE-bench plausible-rate 25% -> 62.5% at 1.85x lower $/task (auto) and
+   37.5% -> 62.5% at 5.6x lower $/task (grok-4.6), because
    binding FULL files beats truncating them inline.
 5. bound + X-HRR-Top-K:5 — right-sized recall for few-shot substitution
 
@@ -97,9 +103,9 @@ eval images, and neither could two RunPod CPU pod attempts — both arm64). Use
 | arm | resolved | empty patch | apply-failed | plausible (patch-shape) |
 |---|---|---|---|---|
 | openzoo/auto | **2/8** | 4 | 2 | 25% |
-| x-ai/grok-4.6 | **2/8** | 4 | 0 | 25% |
+| x-ai/grok-4.6 | **2/8** | 4 | 0 | 37.5% |
 | auto + bound memory | **2/8** | 0 | 5 | 62.5% |
-| grok-4.6 + bound memory | **1/8** | 2 | 4 | 50% |
+| grok-4.6 + bound memory | **1/8** | 2 | 4 | 62.5% |
 | auto + corpus repair (arm 6) | **4/8** | 0 | 2 | 87.5% |
 | grok-4.6 + corpus repair (arm 6) | **3/8** | 0 | 4 | 100% |
 
@@ -117,10 +123,10 @@ beats memory that only includes the code.
 Two honest findings:
 
 1. **The plausible-patch metric flattered the bound arms.** Bound memory made
-   the model always *attempt* a patch (0 empty vs 4 empty on vanilla), but the
-   patches were written against recalled slices rather than exact file bytes,
+   auto always *attempt* a patch (0 empty vs 4 empty on vanilla) and grok-4.6 more
+   often (2 empty vs 4), but the patches were written against recalled slices rather than exact file bytes,
    so hunks mis-anchor and `git apply` rejects them. Strict resolution:
-   bound ≈ vanilla, not the 2.5x the shape-check suggested.
+   bound ≈ vanilla, not the 2.5x (auto) or 1.7x (grok-4.6) the shape-check suggested.
 2. **Coverage is complementary, not redundant.** Vanilla arms resolved
    {sphinx-9591, sympy-17139}; bound arms resolved {django-11728,
    scikit-learn-14894} — zero overlap. Union across arms: 4/8. Memory changes
@@ -141,7 +147,8 @@ edit 400s with `No tool call found for function call output with call_id …`.
 
 The fix is a guard: when a conversation carries tool calls, forward it intact.
 That makes agent loops work and turns memory OFF for them —
-`codex_security_naked_scan.log` shows 732k input tokens, 0 cached. Honest
+`codex_security_naked_scan.log` shows 935,510 input tokens by its last
+line, 0 cached, and ends without saving the scan. Honest
 statement of the tradeoff: for stateful-tool agents this gateway is currently a
 correctness win and a savings no-op. Out-of-band binding (bind the repo once,
 reference it by id, never mutate the live message list) is the shape that would
